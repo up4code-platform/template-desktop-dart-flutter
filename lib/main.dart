@@ -14,7 +14,6 @@ class _ClickerState extends State<Clicker> {
 
   @override
   Widget build(BuildContext context) {
-  	_cl
     return Scaffold(
       body: Center(
         child: TextButton(
